@@ -1,6 +1,6 @@
 ![Git使用规范流程](http://dp2003.com/img/github/github-flow.png)
 
-**以Chord合作开发为例。**
+**以Chord协作开发为例。**
 
 1. 先申请Github帐号
 1. Fork要参加开发的项目，例如在浏览器打开chord项目Github网址 https://github.com/DigitalPlatform/chord ，点击右上角的Fork按钮，根据提示将Chord项目Fork到自己的帐号下。
