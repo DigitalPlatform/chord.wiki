@@ -1,1 +1,1 @@
-![test](http://dp2003.com/img/github-flow.png)
+![Git使用规范流程](http://dp2003.com/img/github-flow.png)
