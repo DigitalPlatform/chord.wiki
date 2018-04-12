@@ -18,6 +18,7 @@
 1. 数字平台Chord有了更新，参于者可以从数字平台Chord拉取更新到自己的chord，反向创建Pull Request即可，再在VS中，同步到本地代码。
 
 ===
+
 Fork协作方式，是一种比较松散的合作方式，具体过程如下：
 
 参于者先 fork 一个自己的 repo。等于是从原来的 Trunk repo，复制到 GitHub 的另外一个位置，形成一个属于自己的私人 repo。然后参于者用 clone 和 push 的方式去开发、测试，修改这个自己的 repo。
