@@ -1,1 +1,2 @@
-Welcome to the chord wiki!
+* 合作开发
+  * [Github合作开发]
