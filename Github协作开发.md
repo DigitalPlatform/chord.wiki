@@ -17,7 +17,11 @@
 ![sync](http://dp2003.com/img/github/push4.png)
 1. 数字平台Chord有了更新，参于者可以从数字平台Chord拉取更新到自己的chord，反向创建Pull Request即可，再在VS中，同步到本地代码。
 
-===
+
+
+***
+
+下面再啰嗦解释一下:
 
 Fork协作方式，是一种比较松散的合作方式，具体过程如下：
 
