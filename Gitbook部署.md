@@ -4,7 +4,7 @@ GitBook 是一个基于 Node 开发的命令行工具，所以需要先安装nod
 * 运行node-v8.11.1-x64.msi，按步骤next，直到安装完成。
 * 完装完成后，在开始菜单有Node.js这个应用。
 * 可以运行uninstall node.js卸载Node。
-* 测试node是否安装成功
+## 2.测试node是否安装成功
 这里用三种方式测试node环境，选其一就可以。
 
 1）在命令行运行node -v
