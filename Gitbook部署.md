@@ -28,7 +28,7 @@ test.js代码如下：
 在命令行输入下面命令  
 `npm install -g gitbook-cli`  
 
-NPM是随同NodeJS一起安装的包管理工具,安装node时npm也一并安装好了，可以通过输入 "npm -v" 来测试是否成功安装。
+NPM是随同NodeJS一起安装的包管理工具,安装node时npm也一并安装好了，可以通过输入 "npm -v" 来测试是否成功安装。  
 -cli表示全局安装Gitbook,可以在系统任何地方运行gitbook命令  
 卸载命令 `npm uninstall -g gitbook`  注：好像没起作用  
 
