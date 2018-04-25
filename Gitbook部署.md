@@ -47,15 +47,28 @@ gitbook init
 
 其中，SUMMARY.md 文件中内容的格式是这样的:  
 
-> `# Summary` 
-> `* [概述](README.md)`  
-> `* [第一章](chapter1/README.md)`  
-> `  * [第一节](chapter1/section1.md)`  
-> `  * [第二节](chapter1/section2.md)`  
-> `* [第二章](chapter2/README.md)`  
-> `  * [第一节](chapter2/section1.md)`  
-> `  * [第二节](chapter2/section2.md)`  
-> `* [结束](end/README.md)`  
+> # Summary
+
+
+
+> * [概述](README.md)
+
+> -----
+
+> * [第一章](chapter1/README.md)
+>  
+>     * [第一节](chapter1/section1.md)
+>     
+>     * [第二节](chapter1/section2.md)
+
+> * [第二章](chapter2/README.md)
+>  
+>     * [第一节](chapter2/section1.md)
+>     * [第二节](chapter2/section2.md)
+
+> * [结束](end/README.md)
+
+
 
 
 当你修改了 SUMMARY.md 文件中的内容后，你可以再次使用 gitbook init 来自动生成对应的目录和文件。
