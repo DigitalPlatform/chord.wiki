@@ -32,5 +32,7 @@ NPM是随同NodeJS一起安装的包管理工具,安装node时npm也一并安装
 -cli表示全局安装Gitbook,可以在系统任何地方运行gitbook命令  
 卸载命令 `npm uninstall -g gitbook`  注：好像没起作用  
 
-
+## 4.检查gitbook是否安装
+在命令行输入 `gitbook -V `  注意：V大写  
+目前GitBook version: 3.2.3  
 
