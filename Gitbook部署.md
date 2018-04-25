@@ -7,12 +7,16 @@ GitBook 是一个基于 Node 开发的命令行工具，所以需要先安装nod
 * 可以运行uninstall node.js卸载Node。
 ## 2.测试node是否安装成功
 这里用三种方式测试node环境，选其一就可以。
+
 1）在命令行运行node -v
+
 2）在命令行运行js语句
 `输入命令：node`
 `再输入：console.log("Hello,World!");`
+
 3）写一个js文件，通过node搭建一个网页
-在磁盘下建立一个app文件夹，app文件夹里面写一个test.js。
+
+先在磁盘下建立一个app文件夹，app文件夹里面写一个test.js。
  
 test.js代码如下：
 `var http = require("http");`
@@ -22,8 +26,9 @@ test.js代码如下：
   `res.write("<p>Hello World</p>");`
 `}).listen(3000);`
 `console.log("HTTP server is listening at port 3000.");`
+
 再从命令行进入app的文件夹，在命令窗口执行【node test.js】
 
-这样就可以在网页上访问你的js了。访问网址http://127.0.0.1:3000。如果你正常访问了，那么就安装成功了。
+然后在浏览器中输入网址http://127.0.0.1:3000。如果你正常访问了，那么就安装成功了。
  
 
