@@ -24,7 +24,11 @@ test.js代码如下：
 * 再从命令行进入app的文件夹，在命令窗口执行【node test.js】  
 * 然后在浏览器中输入网址`http://127.0.0.1:3000。`如果你正常访问了，那么就安装成功了。
 ## 3.gitbook 安装
+
+在命令行输入下面命令  
 `npm install -g gitbook-cli`  
+
+NPM是随同NodeJS一起安装的包管理工具,安装node时npm也一并安装好了，可以通过输入 "npm -v" 来测试是否成功安装。
 -cli表示全局安装Gitbook,可以在系统任何地方运行gitbook命令  
 
 //卸载命令
