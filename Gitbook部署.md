@@ -86,9 +86,9 @@ gitbook serve 命令实际上会首先调用 gitbook build 编译书籍，完成
 之后，你就可以使用浏览器打开 `http://127.0.0.1:4000` 查看效果了。
 ![localhost](http://dp2003.com/img/gitbook/localhost-400.png)
 
-gitbook部署参考地址
-https://www.zybuluo.com/yangfch3/note/158290
-https://segmentfault.com/a/1190000004482449
+gitbook部署参考地址  
+https://www.zybuluo.com/yangfch3/note/158290  
+https://segmentfault.com/a/1190000004482449  
 
-Markdown语法
-http://wowubuntu.com/markdown/
+Markdown语法  
+http://wowubuntu.com/markdown/  
