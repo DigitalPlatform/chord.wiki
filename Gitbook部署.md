@@ -65,22 +65,22 @@ NPM是随同NodeJS一起安装的包管理工具,安装node时npm也一并安装
 书籍目录结构创建完成以后，我们就可以使用 gitbook serve 来编译和预览书籍了：
 gitbook serve 命令实际上会首先调用 gitbook build 编译书籍，完成以后会打开一个 web 服务器，监听在本地的 4000 端口。
 
-$ gitbook serve
-
+    C:\0-d\0-book\mybook>gitbook serve
     Live reload server started on port: 35729
     Press CTRL+C to quit ...
-info: loading book configuration....OK
-info: load plugin gitbook-plugin-highlight ....OK
-info: load plugin gitbook-plugin-search ....OK
-info: load plugin gitbook-plugin-sharing ....OK
-info: load plugin gitbook-plugin-fontsettings ....OK
-info: load plugin gitbook-plugin-livereload ....OK
-info: >> 5 plugins loaded
-info: start generation with website generator
-info: clean website generator
-info: OK
-info: generation is finished
-
-Starting server ...
-Serving book on http://localhost:4000
+    info: 7 plugins are installed
+    info: loading plugin "livereload"... OK
+    info: loading plugin "highlight"... OK
+    info: loading plugin "search"... OK
+    info: loading plugin "lunr"... OK
+    info: loading plugin "sharing"... OK
+    info: loading plugin "fontsettings"... OK
+    info: loading plugin "theme-default"... OK
+    info: found 8 pages
+    info: found 7 asset files
+    info: >> generation finished with success in 0.7s !
+    Starting server ...
+    Serving book on http://localhost:4000
+    Starting server ...
+    Serving book on http://localhost:4000
 之后，你就可以使用浏览器打开 http://127.0.0.1:4000 查看效果了。就是这么简单。
