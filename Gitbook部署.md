@@ -1,4 +1,4 @@
-GitBook 是一个基于 Node 开发的命令行工具，所以需要先安装nodejs，以便能够使用 npm 来安装 gitbook。
+GitBook 是一个基于 Node 开发的命令行工具，所以需要先安装nodejs，再使用 npm 来安装 gitbook。
 ## 1.安装Node环境
 * 从官网 https://nodejs.org/#download 下载Node.js安装包，是一个msi文件。
 * 运行node-v8.11.1-x64.msi，按步骤next，直到安装完成。
