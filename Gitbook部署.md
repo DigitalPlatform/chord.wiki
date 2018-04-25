@@ -41,4 +41,19 @@ NPM是随同NodeJS一起安装的包管理工具,安装node时npm也一并安装
 在命令行窗口进入自己的目录mybook  
 
 然后输入命令：
-gitbook init      //初始化目录文件
+gitbook init  
+之后目录中会自动生成 README.md 和 SUMMARY.md 两个文件。  
+这两个文件在 GitBook 项目中是必须存在的，其中 README.md 是对书籍的简单介绍，SUMMARY.md 是对书籍目录的描述，并且 GitBook 会通过该文件中的目录描述自动生成对应的目录和文件。  
+
+其中，SUMMARY.md 文件中内容的格式是这样的:
+`# Summary` 
+`* [概述](README.md)`  
+`* [第一章](chapter1/README.md)`  
+    `* [第一节](chapter1/section1.md)`  
+    `* [第二节](chapter1/section2.md)`  
+`* [第二章](chapter2/README.md)`  
+    `* [第一节](chapter2/section1.md)`  
+    `* [第二节](chapter2/section2.md)`  
+`* [结束](end/README.md)`  
+
+当你修改了 SUMMARY.md 文件中的内容后，你可以再次使用 gitbook init 来自动生成对应的目录和文件。
