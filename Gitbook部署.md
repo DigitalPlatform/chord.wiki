@@ -23,3 +23,10 @@ test.js代码如下：
 `console.log("HTTP server is listening at port 3000.");`  
 * 再从命令行进入app的文件夹，在命令窗口执行【node test.js】  
 * 然后在浏览器中输入网址`http://127.0.0.1:3000。`如果你正常访问了，那么就安装成功了。
+## 3.gitbook 安装
+`npm install -g gitbook-cli`  
+-cli表示全局安装Gitbook,可以在系统任何地方运行gitbook命令  
+
+//卸载命令
+`npm uninstall -g gitbook`  
+
