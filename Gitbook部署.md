@@ -83,4 +83,4 @@ gitbook serve 命令实际上会首先调用 gitbook build 编译书籍，完成
     Serving book on http://localhost:4000
     Starting server ...
     Serving book on http://localhost:4000
-之后，你就可以使用浏览器打开 http://127.0.0.1:4000 查看效果了。就是这么简单。
+之后，你就可以使用浏览器打开 http://127.0.0.1:4000 查看效果了。
