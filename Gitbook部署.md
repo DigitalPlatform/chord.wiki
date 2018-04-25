@@ -36,3 +36,9 @@ NPM是随同NodeJS一起安装的包管理工具,安装node时npm也一并安装
 在命令行输入 `gitbook -V `  注意：V大写  
 目前GitBook version: 3.2.3  
 
+## 5.Gitbook使用
+创建一个自己的书籍目录，例如mybook  
+在命令行窗口进入自己的目录mybook  
+
+然后输入命令：
+gitbook init      //初始化目录文件
