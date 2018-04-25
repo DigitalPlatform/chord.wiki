@@ -48,10 +48,7 @@ gitbook init
 其中，SUMMARY.md 文件中内容的格式是这样的:  
 
     # Summary
-
-
-
-* [概述](README.md)
+    * [概述](README.md)
 
 -----
 
