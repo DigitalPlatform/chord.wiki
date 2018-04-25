@@ -18,13 +18,13 @@ GitBook 是一个基于 Node 开发的命令行工具，所以需要先安装nod
 先在磁盘下建立一个app文件夹，app文件夹里面写一个test.js。
  
 test.js代码如下：
-`var http = require("http");  `
-`http.createServer(function(req, res) {  `
-  `res.writeHead( 200 , {"Content-Type":"text/html"});  `
-  `res.write("<h1>Node.js</h1>");  `
-  `res.write("<p>Hello World</p>");  `
-`}).listen(3000);  `
-`console.log("HTTP server is listening at port 3000.");  `
+var http = require("http");  
+http.createServer(function(req, res) {  
+  res.writeHead( 200 , {"Content-Type":"text/html"});  
+  res.write("<h1>Node.js</h1>");  
+  res.write("<p>Hello World</p>");  
+}).listen(3000);  
+console.log("HTTP server is listening at port 3000.");  
 
 再从命令行进入app的文件夹，在命令窗口执行【node test.js】
 
