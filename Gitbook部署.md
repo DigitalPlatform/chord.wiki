@@ -58,8 +58,4 @@ gitbook init
     * [结束](end/README.md)
 
 
-
-
-
-
 当你修改了 SUMMARY.md 文件中的内容后，你可以再次使用 gitbook init 来自动生成对应的目录和文件。
