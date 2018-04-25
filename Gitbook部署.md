@@ -1,13 +1,13 @@
-#一.安装Node环境
+# 一.安装Node环境
 GitBook 是一个基于 Node 开发的命令行工具，所以需要先安装nodejs，以便能够使用 npm 来安装 gitbook。
-##1.下载安装包
+## 1.下载安装包
 从官网 https://nodejs.org/#download 下载Node.js安装包
 下载完成，是一个msi文件。
-##2.安装
-运行node-v8.11.1-x64.msi，按步骤next，直到安装完成。
-完装完成后，在开始菜单有Node.js这个应用。
-可以运行uninstall node.js卸载Node。
-##3.测试nodejs是否安装成功
+## 2.安装
+* 运行node-v8.11.1-x64.msi，按步骤next，直到安装完成。
+* 完装完成后，在开始菜单有Node.js这个应用。
+* 可以运行uninstall node.js卸载Node。
+## 3.测试nodejs是否安装成功
 这里用三种方式测试node环境，选其一就可以。
 * 在命令行运行node -v
 * 在命令行运行js语句
