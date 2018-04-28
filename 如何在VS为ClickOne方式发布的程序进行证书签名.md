@@ -3,6 +3,6 @@
 
 下方的时间戳服务器URL填写：`http://timestamp.comodoca.com/rfc3161`。
 
-最后编译生成程序，如果签名不成功，可能是通讯问题，多编译几次。
-
 ![clickonce签名](http://dp2003.com/img/vs-clickonce-pfx.png)
+
+最后编译生成程序，如果签名不成功，可能是通讯问题，多编译几次。
