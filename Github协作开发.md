@@ -2,6 +2,8 @@
 
 **以Chord协作开发为例。**
 
+### 一、Fork项目 and 把自己的项目克隆到本地
+
 1. 先申请Github帐号
 
 2. Fork要参加开发的项目，例如在浏览器打开chord项目Github网址 https://github.com/DigitalPlatform/chord ，点击右上角的Fork按钮，根据提示将Chord项目Fork到自己的帐号下。
