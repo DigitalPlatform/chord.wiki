@@ -4,5 +4,8 @@
   * [[Github协作开发]]
   * [[Gitbook部署]]
 
+* 安装部署
+  * [dp2Capo 安装配置](dp2Capo-安装配置)
+
 * 函数库
   * [MarcQuery 函数库应用指南](MarcQuery-函数库应用指南)
