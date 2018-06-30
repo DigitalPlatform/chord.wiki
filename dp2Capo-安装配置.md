@@ -1,25 +1,30 @@
+## dp2Capo 模块介绍
+
 dp2Capo 模块是一个用于桥接 dp2library 和外部系统的模块。它具有以下功能：
 
 * 提供 Z39.50 服务功能，让 dp2library 中的数据能通过 Z39.50 协议发布，提供给各种 Z39.50 前端检索；
 
 * 和 dp2MServer 点对点服务器连接，让 dp2library 服务器加入“我爱图书馆”微信公众号分布式网络，和共享检索网络。
 
-# dp2Capo 安装配置
+## 环境准备
 
-利用 chordInstaller (chord安装实用工具)可以在一台服务器机器上安装 dp2Capo 模块。
+dp2Capo 模块需要通过 chordInstaller (chord安装实用工具)来安装。
 
 chordInstaller 的安装包下载地址为：
 
 [http://dp2003.com/chordinstaller/v1/publish.htm](http://dp2003.com/chordinstaller/v1/publish.htm)
 
+请在打算安装 dp2Capo 模块的服务器上先安装 dp2Installer 工具。
 
 启动 chordInstaller 时，如果以前用它安装过 dp2Capo 模块，它会检查 dp2Capo 模块是否有更新，有更新会提示，按照提示操作即可。
 
 chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp2Capo 模块的命令。
 
-## 安装
+## 利用 dp2Installer 安装 dp2Capo 模块
 
-用 chordInstaller 的菜单“dp2Capo/安装 dp2Capo”命令，可以安装 dp2Capo 模块。在复制完必要的程序文件以后，它会弹出一个实例管理对话框，我们需要在里面创建一个或多个实例。每个实例负责和一个特定的 dp2library 和 dp2mserver 服务器连接。
+用 chordInstaller 的菜单“dp2Capo/安装 dp2Capo”命令，可以安装 dp2Capo 模块。在复制完必要的程序文件以后，它会弹出一个实例管理对话框，我们需要在里面配置全局参数，然后创建一个或多个实例。
+
+每个实例负责和一个特定的 dp2library 和 dp2mserver 服务器连接。
 
 在创建实例的对话框里面，我们需要依次配置如下参数：
 
@@ -34,6 +39,14 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 * Z39.50 服务。配置 dp2capo 本实例的 Z39.50 服务参数。点配置界面这里右边的“...”按钮，可以进行具体配置，在稍后介绍。
 
 上面的一些配置参数之间有互相连带的关系。如果要连接 dp2mserver，那么 dp2library 服务器参数和 dp2mserver 服务器参数都必须配置。如果要启用 Z39.50 服务，则 dp2library 服务器参数和 Z39.50 服务参数需要配置，但 dp2mserver 服务器参数不用配置。
+
+## 配置全局参数
+
+在实例管理对话框右上角点“全局参数”按钮，打开全局参数对话框。
+
+在“Z39.50服务”属性页。如果打算启用 Z39.50 服务，需要勾选“启用 Z39.50 服务”，然后设定好端口号，一般端口号可设定为 210。配置完成后，注意还需要在服务器 Windows 防火墙中添加一个规则，允许 TCP 210 端口入站。
+
+除了在这里启用 Z39.50 服务以外，后面还需要在打算(以 Z39.50)发布的实例那里配置 Z39.50 参数。允许多个实例都使用同一个 TCP 端口提供 Z39.50 提供服务。在 Z39.50 前端访问 dp2Capo 中 Z39.50 服务的时候，用户名可以使用 `用户名@实例名` 这样的格式，就可以明确检索特定的实例了。如果用户名中没有 @ 和以后的部分，则被当作检索第一个实例。为此，后面在创建实例的时候，可以特意把实例名取成有意义的名称，以便于 Z39.50 前端访问。
 
 ## 配置 dp2library 服务器参数
 
