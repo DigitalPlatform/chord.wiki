@@ -13,4 +13,4 @@
 * 文档
   * [读者如何找回密码](读者如何找回密码)
   * [好书推荐](https://github.com/DigitalPlatform/chord/wiki/%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90-%E5%8A%9F%E8%83%BD)
-  * [如何绑定读者账号]([如何绑定读者账号](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7))
+  * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
