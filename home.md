@@ -5,6 +5,7 @@
   * [[Gitbook部署]]
 
 * 安装部署
+  * [dp2capo安装地址](http://dp2003.com/chordInstaller/v1/publish.htm)
   * [dp2Capo 安装配置](dp2Capo-安装配置)
 
 * 函数库
