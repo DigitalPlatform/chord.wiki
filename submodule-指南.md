@@ -1,0 +1,25 @@
+
+chord 和 dp2 共享一套函数库，函数库采用 submodule 方式存储。
+
+## 如何为一个 repo 加入 submodule
+
+可参考：
+https://chrisjean.com/git-submodules-adding-using-removing-and-updating/
+
+https://segmentfault.com/a/1190000003076028
+
+
+## 当 submodule 的更新后，如何让引用它的 repo 引用最新版本
+
+以 TestGitHub 引用 TestLibrary1 为例。
+
+1) 先修改 TestLibrary1 中的文件，然后 commit 和 push 修改。
+2) 在 TestGitHub 中如下操作 Git:
+```
+PS C:\test\TestGitHub>
+git submodule add --force https://github.com/DigitalPlatform/TestLibrary1.git TestLibrary1
+git submodule init
+git submodule update
+git commit -a -m 'update submodule to new version'
+git push
+```
