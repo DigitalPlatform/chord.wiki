@@ -25,10 +25,12 @@ git commit -a -m 'update submodule to new version'
 git push
 ```
 
-## 本地文件刷新后，DigitalPlatform.Base Project 无法加载的问题
+## 已有的克隆，本地文件刷新后，DigitalPlatform.Base Project 无法加载的问题
 
 进入 Git Console，执行
 ```
 git submodule init
 git submodule update
 ```
+
+If you have an existing clone, make sure to run git submodule sync to update your local clone with the new locations for the submodules.
