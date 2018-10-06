@@ -3,6 +3,7 @@
 * 合作开发
   * [[Github协作开发]]
   * [[Gitbook部署]]
+  * [submodule 指南](submodule-指南)
 
 * 安装部署
   * [dp2capo安装地址](http://dp2003.com/chordInstaller/v1/publish.htm)
