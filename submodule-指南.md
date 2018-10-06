@@ -8,6 +8,7 @@ https://chrisjean.com/git-submodules-adding-using-removing-and-updating/
 
 https://segmentfault.com/a/1190000003076028
 
+最后在 VS2017 里面，给应用程序的 .sln 添加来自 submodule 的 .proj。然后将更新 commit 和 push 到应用程序的 repo 即可。
 
 ## 当 submodule 的更新后，如何让引用它的 repo 引用最新版本
 
