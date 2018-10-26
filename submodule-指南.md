@@ -25,7 +25,7 @@ git commit -a -m 'update submodule to new version'
 git push
 ```
 
-## 已有的克隆，本地文件刷新后，DigitalPlatform.Base Project 无法加载的问题
+## 已有的克隆，本地文件刷新后，DigitalPlatform.Core Project 无法加载的问题
 
 进入 Git Console，执行
 ```
