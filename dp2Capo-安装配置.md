@@ -20,7 +20,7 @@ chordInstaller 的安装包下载地址为：
 
 chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp2Capo 模块的命令。
 
-## 利用 dp2Installer 安装 dp2Capo 模块
+## 利用 chordInstaller 安装 dp2Capo 模块
 
 用 chordInstaller 的菜单“dp2Capo/安装 dp2Capo”命令，可以安装 dp2Capo 模块。在复制完必要的程序文件以后，它会弹出一个实例管理对话框，我们需要在里面配置全局参数，然后创建一个或多个实例。
 
