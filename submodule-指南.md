@@ -27,7 +27,36 @@ git push
 
 https://stackoverflow.com/questions/5828324/update-git-submodule-to-latest-commit-on-origin
 ```
-git submodule foreach git pull origin master
+PS C:\dp2> cd dp-library
+PS C:\dp2\dp-library> git checkout master
+Already on 'master'
+Your branch is up to date with 'origin/master'.
+PS C:\dp2\dp-library> git pull
+remote: Enumerating objects: 7, done.
+remote: Counting objects: 100% (7/7), done.
+remote: Compressing objects: 100% (1/1), done.
+remote: Total 4 (delta 3), reused 4 (delta 3), pack-reused 0
+Unpacking objects: 100% (4/4), done.
+From https://github.com/DigitalPlatform/dp-library
+   7223dde..25f5174  master     -> origin/master
+Updating 7223dde..25f5174
+Fast-forward
+ DigitalPlatform.Core/ByteArray.cs | 338 +++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 337 insertions(+), 1 deletion(-)
+PS C:\dp2\dp-library> cd ..
+PS C:\dp2> git commit -am "update submodule"
+[dev e46146c1] update submodule
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+PS C:\dp2> git push
+Counting objects: 2, done.
+Delta compression using up to 8 threads.
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 244 bytes | 244.00 KiB/s, done.
+Total 2 (delta 1), reused 0 (delta 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DigitalPlatform/dp2.git
+   92cce5f2..e46146c1  dev -> dev
+PS C:\dp2>
 ```
 
 ## 已有的克隆，本地文件刷新后，DigitalPlatform.Core Project 无法加载的问题
