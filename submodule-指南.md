@@ -68,3 +68,9 @@ git submodule update
 ```
 
 If you have an existing clone, make sure to run git submodule sync to update your local clone with the new locations for the submodules.
+
+## 参考文献：
+
+https://stackoverflow.com/questions/5828324/update-git-submodule-to-latest-commit-on-origin
+
+https://stackoverflow.com/questions/1777854/how-can-i-specify-a-branch-tag-when-adding-a-git-submodule
