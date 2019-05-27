@@ -10,7 +10,6 @@
 ![fork](http://dp2003.com/img/github/1.png)
 
 3. 进入到自己帐户下的Chord，复制地址，打开VS，将 fork 以后新创建在自己项目下chord克隆到本地。
-
 ![clone](http://dp2003.com/img/github/2.png)
 
 3. 在VS里修改代码，提交更改，并同步到自己的Chord。
