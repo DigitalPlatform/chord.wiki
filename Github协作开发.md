@@ -12,17 +12,17 @@
 3. 进入到自己帐户下的Chord，复制地址，打开VS，将 fork 以后新创建在自己项目下chord克隆到本地。
 ![clone](http://dp2003.com/img/github/2.png)
 
-3. 在VS里修改代码，提交更改，并同步到自己的Chord。
+4. 在VS里修改代码，提交更改，并同步到自己的Chord。
 ![change](http://dp2003.com/img/github/3.png)
 ![sync](http://dp2003.com/img/github/4.png)
 
-4. 在Github，从自己的Chord向数字平台Chord提交Pull Request，这个过程在上图中叫push推，代码经数字平台人员审核后，合并到数字平台/Chord。
+5. 在Github，从自己的Chord向数字平台Chord提交Pull Request，这个过程在上图中叫push推，代码经数字平台人员审核后，合并到数字平台/Chord。
 ![sync](http://dp2003.com/img/github/push.png)
 ![sync](http://dp2003.com/img/github/push2.png)
 ![sync](http://dp2003.com/img/github/push3.png)
 ![sync](http://dp2003.com/img/github/push4.png)
 
-5. 数字平台Chord有了更新，参于者可以从数字平台Chord拉取更新到自己的chord，反向创建Pull Request即可，再在VS中，同步到本地代码。
+6. 数字平台Chord有了更新，参于者可以从数字平台Chord拉取更新到自己的chord，反向创建Pull Request即可，再在VS中，同步到本地代码。
 
 
 
