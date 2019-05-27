@@ -23,6 +23,9 @@ git commit -a -m 'update submodule to new version'
 git push
 ```
 
+*（注：Git CMD工具针对message需要半角双引号括起来，GitHub公司的Git Shell可以使用单引号。）*
+
+
 ## 当 submodule 的更新后，如何让引用它的 repo 引用最新版本
 
 https://stackoverflow.com/questions/5828324/update-git-submodule-to-latest-commit-on-origin
