@@ -16,7 +16,7 @@
 
   === “我爱图书馆”微信公众号===
   * [我爱图书馆的相关设施](我爱图书馆的相关设施)
-  * [我爱图书馆使用说明](我爱图书馆-使用说明)
+  * [[我爱图书馆 功能介绍]]
   * [读者如何找回密码](读者如何找回密码)
   * [如何查询图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E8%AF%A2%E5%9B%BE%E4%B9%A6)
   * [ 如何绑定工作人员账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%B4%A6%E6%88%B7)
