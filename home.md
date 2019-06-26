@@ -30,5 +30,7 @@
   * [ 如何续借图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%AD%E5%80%9F%E5%9B%BE%E4%B9%A6)
   * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
   * [[读者如何预约图书]]
+  
+  * [[读者借还书权限设置]]
  
     
