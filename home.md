@@ -26,7 +26,7 @@
   * [工作人员如何设置图书馆介绍](https://github.com/DigitalPlatform/chord/wiki/%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E5%9B%BE%E4%B9%A6%E9%A6%86%E4%BB%8B%E7%BB%8D)
   * [如何查看读者自己的信息](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E7%9C%8B%E8%AF%BB%E8%80%85%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BF%A1%E6%81%AF)
   * [如何运用公众号进行图书借还](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E8%BF%90%E7%94%A8%E5%85%AC%E4%BC%97%E5%8F%B7%E8%BF%9B%E8%A1%8C%E5%9B%BE%E4%B9%A6%E5%80%9F%E8%BF%98)
-  * * [[公众号图书专业借还]]
+  * [[公众号图书专业借还]]
   * [ 如何续借图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%AD%E5%80%9F%E5%9B%BE%E4%B9%A6)
   * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
   * [[读者如何预约图书]]
