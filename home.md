@@ -19,7 +19,7 @@
   * [[我爱图书馆 功能介绍]]
   * [如何查询图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E8%AF%A2%E5%9B%BE%E4%B9%A6)
   * [读者如何找回密码](读者如何找回密码)
-  * [[读者如何通过公众号修改密码]]
+  * [[读者如何修改密码]]
   * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
   * [如何查看读者自己的信息](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E7%9C%8B%E8%AF%BB%E8%80%85%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BF%A1%E6%81%AF)
   * [如何续借图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%AD%E5%80%9F%E5%9B%BE%E4%B9%A6)
