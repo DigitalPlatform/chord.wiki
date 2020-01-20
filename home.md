@@ -12,7 +12,7 @@
 * 函数库
   * [MarcQuery 函数库应用指南](MarcQuery-函数库应用指南)
 
-*  我爱图书馆 微信公众号
+* 我爱图书馆 微信公众号
   * [我爱图书馆的相关设施](我爱图书馆的相关设施)
   * [[我爱图书馆 功能介绍]]
   * [如何查询图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E8%AF%A2%E5%9B%BE%E4%B9%A6)
