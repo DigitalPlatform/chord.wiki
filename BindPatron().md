@@ -38,7 +38,7 @@ Password:test
 Bindid:weixinid:12345
 Style:single
 Result Type List:
-``
+```
 
 返回的是用户账户信息的XML格式(不受Result Type List 的影响):
 
