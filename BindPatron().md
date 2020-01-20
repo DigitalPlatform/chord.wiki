@@ -29,6 +29,7 @@ Result Type List:xml
 返回的是读者记录XML格式
 
 ### 案例2:
+
 ```
 Remote User Name:dp2capo
 Action:bind
@@ -38,7 +39,9 @@ Bindid:weixinid:12345
 Style:single
 Result Type List:
 ``
+
 返回的是用户账户信息的XML格式(不受Result Type List 的影响):
+
 ```
 <account name="supervisor" 
 rights="amerce,amercemodifycomment,amercemodifyprice,amerceundo,batchtask,bindpatron,borrow,changecalendar,changereaderbarcode,changereaderpassword,changereaderstate,changeuser,changeuserpassword,clearalldbs,client_deletebibliosubrecords,client_simulateborrow,client_uimodifyorderrecord,deletecalendar,deletesettlement,deleteuser,devolvereaderinfo,download,foregift,getbiblioinfo,getbibliosummary,getcalendar,getchannelinfo,getcommentinfo,getissueinfo,getiteminfo,getoperlog,getorderinfo,getpatrontempid,getreaderinfo,getrecord,getres,getsystemparameter,getuser,hire,inventory,inventorydelete,listbibliodbfroms,listdbfroms,lost,managecache,managechannel,managecomment,managedatabase,movereaderinfo,newcalendar,newuser,order,passgate,read,renew,repairborrowinfo,reservation,restore,return,returnforegift,search,searchbiblio,searchcharging,searchcomment,searchissue,searchitem,searchorder,searchreader,setbiblioinfo,setclock,setcommentinfo,setissueinfo,setiteminfo,setorderinfo,setreaderinfo,setsystemparameter,settailnumber,settlement,setutilinfo,undosettlement,upload,urgentrecover,verifyreaderpassword,viewreport,writeobject,writerecord,writetemplate,writeres,level-1,resetpasswordreturnmessage,getmsmqmessage" 
@@ -49,6 +52,7 @@ binding="testid:123456" />
 ```
 
 ### 案例3:
+
 ```
 Remote User Name:dp2capo
 Action:bind
