@@ -58,6 +58,7 @@ Bindid:weixinid:12345
 Style:single
 Result Type List:
 ```
+
 其中，Query Word为读者二维码。二维码字符串本身内容为“PQR:xxxxxx”形态。
 
 Password为二维码字符串通过SHA1算法计算出来的hash码：
