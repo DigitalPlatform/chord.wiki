@@ -1,5 +1,5 @@
-## dp2mserver帐户
-dp2mserver的账户具有若干字段。
+## dp2Mserver帐户
+dp2Mserver的账户具有若干字段。
 ![](http://dp2003.com:8088/doc/server/../Public/Uploads/2020-01-20/5e2564f20b091.png)
 
 其中群组字段，可以用逗号间隔定义若干个该用户加入的群组名或者ID。在这里，对默认的群组使用名字，而运行中成员创建的各种群组用ID。
