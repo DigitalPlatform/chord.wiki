@@ -4,6 +4,7 @@
   * [[Github协作开发]]
   * [[Gitbook部署]]
   * [submodule 指南](submodule-指南)
+  * [[点对点接口开发文档]]
 
 * 安装部署
   * [dp2capo安装地址](http://dp2003.com/chordInstaller/v1/publish.htm)
@@ -12,7 +13,7 @@
 * 函数库
   * [MarcQuery 函数库应用指南](MarcQuery-函数库应用指南)
 
-* [[点对点接口开发文档]]
+
 
 * 我爱图书馆 微信公众号
   * [我爱图书馆的相关设施](我爱图书馆的相关设施)
