@@ -9,6 +9,8 @@
 * 安装部署
   * [dp2capo安装地址](http://dp2003.com/chordInstaller/v1/publish.htm)
   * [dp2Capo 安装配置](dp2Capo-安装配置)
+  * [[如何配置Z39.50服务器]]
+  * [[如何配置SIP2服务器]]
 
 * 函数库
   * [MarcQuery 函数库应用指南](MarcQuery-函数库应用指南)
