@@ -5,6 +5,7 @@
 * 安装部署
   * [dp2capo安装地址](http://dp2003.com/chordInstaller/v1/publish.htm)
   * [dp2Capo 安装配置](dp2Capo-安装配置)
+  * [[如何通过ChordInstaller升级dp2capo桥接模块]]
   * [[如何配置Z39.50服务器]]
   * [[如何配置SIP2服务器]]
   * [[如何为图书馆配置微信公众号]]
