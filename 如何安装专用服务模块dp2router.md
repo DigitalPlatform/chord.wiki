@@ -41,3 +41,7 @@ ip地址：填写服务器的外网ip地址
 ### 5. 绑定服务人员的手机号，
 在用户界面的绑定字段设置格式为`router_ip:ip地址1|ip地址2|*sms,sms:手机号1|手机号2|*router_ip`
 例如`router_ip:58.240.197.146|*sms,sms:13862157150|*router_ip`
+
+
+***
+参考 https://github.com/DigitalPlatform/chord/issues/223
