@@ -27,28 +27,17 @@ ip地址：填写服务器的外网ip地址
 配置完毕点击下方【确定】按钮，再次点击下方【确定】按钮，返回实例管理页面。
 
 ### 3. 检查capo_XXX帐户的义务是否包含webCall:router
-在chordInstaller里打开dp2mserver的参数配置，
-在“dp2MServer服务器URL（U）”下的文本输入框填写
-8083
-用户名 填写自己新建的账户，格式为：capo_xxx,这个会在 登录dp2内务 使用的穿透地址上用到
-点击【创建】，弹出“确认身份”页面，此时输入的服务器地址，用户名 详情请咨询服务人员，（公众号创建capo）
-点击【确定】按钮，弹出“请指定图书馆名”，输入完毕后，跳出提示框【是否允许webCall（通过dp2Router访问dp2Library）？】
-选择【是】
-注意：这步骤是确保capo_***账户的义务里加上webCall:router，这一步也可在创建capo_***帐号时，按上文提示进行设置。
-（如果创建capo_***时没有设置webCall:router，可通过dp2内务，登录dp2mserver用户管理，为capo_***的义务加上该值）
+在chordInstaller里打开dp2mserver的参数配置，如果尚未配置dp2mserver参数，按下面说明配置：
+1）dp2MServer服务器URL：填写`http://localhost:8083/dp2MServer`  
+2）创建capo_XXX帐户
+用户名：填写新创建的账户，格式为：capo_xxx （这个用户名会是穿透登录地址的一部分）    
+密码和再次输入密码：输入该capo_XXX帐户的密码，点击【创建】按钮，弹出“确认身份”页面，此时输入的dp2mserver服务器地址，管理员用户名和密码（管理员帐户信息请咨询数字平台服务人员）。然后点击【确定】按钮，弹出“请指定图书馆名”，输入 图书馆名称，点确定。最后弹出提示框【是否允许webCall（通过dp2Router访问dp2Library）？】，选择【是】，这步骤是确保capo_***账户的义务里加上webCall:router。
 
-全部配置完成后，再次点击下方【确定】按钮，完成dp2Router配置。
+（注：如果创建capo_***时没有设置webCall:router，可通过dp2内务，登录dp2mserver用户管理，为capo_***的义务加上该值）
 
+### 4. 在前端内务测试通过穿透方式登录dp2library服务器
+在dp2内务，登录时地址输入`rest.http://dp2003.com:8888/capo_***/rest`，输入dp账号和密码 检查能访问。
 
-确保已经查看capo_XXX的具体名称，然后通过内务
-确保capo_XXX账户的义务里加上webCall:router，这一步也可在创建capo_***帐号时，按提示进行设置。（如果创建capo_***时没有设置webCall:router，可通过dp2内务，登录dp2mserver用户管理，为capo_***的义务加上该值）
-
-
-
-5. 在dp2内务，登录时地址输入`rest.http://dp2003.com:8888/capo_***/rest`，输入账号和密码 检查能访问。
-
-6. 绑定服务人员的手机号，在用户界面的绑定字段设置格式为`router_ip:ip地址1|ip地址2|*sms,sms:手机号1|手机号2|*router_ip`
+### 5. 绑定服务人员的手机号，
+在用户界面的绑定字段设置格式为`router_ip:ip地址1|ip地址2|*sms,sms:手机号1|手机号2|*router_ip`
 例如`router_ip:58.240.197.146|*sms,sms:13862157150|*router_ip`
-
-7. 前端访问测试
-在外网，测试用内务前端通过穿透方式访问服务器是否正常。
