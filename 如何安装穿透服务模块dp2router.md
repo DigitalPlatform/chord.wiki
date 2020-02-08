@@ -50,7 +50,7 @@ router_ip是前端电脑的出口ip地址，设置好IP之后，这个IP的前�
 
 ### 5. 在前端内务测试通过穿透方式登录dp2library服务器
 在dp2内务，登录时地址输入`rest.http://dp2003.com:8888/capo_***/rest`，输入dp账号和密码 检查是否能访问。
-[如何通过穿透方式访问dp2服务器](https://github.com/DigitalPlatform/chord/issues/238)
+参考[如何通过穿透方式访问dp2服务器](https://github.com/DigitalPlatform/chord/issues/238)
 
 
 
