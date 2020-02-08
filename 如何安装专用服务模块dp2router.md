@@ -2,14 +2,18 @@
 
 在服务器上打开dp2Installer安装实用工具，点击菜单“dp2Library/配置实例"，双击打开对应的实例，检查是否配置了rest协议，如果没有配置，点击右侧按钮...，打开“协议绑定”页面，选择REST协议。注意rest默认地址是 `rest.http://localhost/dp2library/rest/实例名/ `，但router功能要求rest协议末尾地址一定是rest，所以要把地址改为`rest.http://localhost/dp2library/实例名/rest/`。 
 
-### 2. 配置capo_XXX帐户，并且义务需包含webCall:router
-在chordInstaller里打开dp2mserver的参数配置，如果尚未配置dp2mserver参数，按下面说明配置：
+### 2. 配置dp2MServer地址和capo_XXX帐户，并且义务需包含webCall:router
+在chordInstaller里打开dp2mserver的参数配置。
+
+如果尚未配置dp2mserver参数，按下面说明配置：
 1）dp2MServer服务器URL：填写`http://localhost:8083/dp2MServer`  
 2）创建capo_XXX帐户
-用户名：填写新创建的账户，格式为：capo_xxx （这个用户名会是穿透登录地址的一部分）    
-密码和再次输入密码：输入该capo_XXX帐户的密码，点击【创建】按钮，弹出“确认身份”页面，此时输入的dp2mserver服务器地址，管理员用户名和密码（管理员帐户信息请咨询数字平台服务人员）。然后点击【确定】按钮，弹出“请指定图书馆名”，输入 图书馆名称，点确定。最后弹出提示框【是否允许webCall（通过dp2Router访问dp2Library）？】，选择【是】，这步骤是确保capo_***账户的义务里加上webCall:router。
+用户名：填写一个新的账户名，格式为：capo_xxx （这个用户名会是穿透登录地址的一部分）    
+密码和再次输入密码：输入该capo_XXX帐户的密码。
+3）点击【创建】按钮，弹出“确认身份”页面，此时输入的dp2mserver服务器地址，管理员用户名和密码（管理员帐户信息请咨询数字平台服务人员）。然后点击【确定】按钮，弹出“请指定图书馆名”，输入 图书馆名称，点确定。最后弹出提示框【是否允许webCall（通过dp2Router访问dp2Library）？】，选择【是】，这步骤是确保capo_***账户的义务里加上webCall:router。
 
-（注：如果创建capo_***时没有设置webCall:router，可通过dp2内务，登录dp2mserver用户管理，为capo_***的义务加上该值）
+
+如果前期已经配置好了dp2MServer地址和capo_XXX帐户，需要在内务的固定面板“分享”界面，登录dp2mserver用户管理（需先在“消息/参数配置的'属性'页配置好dp2mserver服务器url，超级管理员帐号和密码请联系数字平台服务人员”），为capo_***的义务加上webCall:router这个配置。
 
 ### 3. 设置dp2router参数
 
