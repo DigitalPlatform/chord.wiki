@@ -30,18 +30,16 @@
 
 **在 dp2library 上创建 dp 账户** 按钮：dp2Router 穿透访问的时候，是用 dp2library 服务器中一个名为 dp 的专用账户进行的，目的是为了让用户单位可以控制和审计这些访问行文。需要创建这个账户。这个按钮可以在相关 dp2library 服务器中快速创建这个账户。
 
-点击按钮【在dp2library上创建dp账户...】
-输入服务器地址，输入管理员帐户和密码（需要图书馆老师们配合输入）。然后弹出出“创建dp账户”页面
-用户名：dp
-密码：输入特定密码
-ip地址：填写服务器的外网ip地址
+点击按钮【在dp2library上创建dp账户...】    
+输入服务器地址，输入管理员帐户和密码（需要图书馆老师们配合输入）。然后弹出出“创建dp账户”页面    
+用户名：dp    
+密码：输入特定密码(咨询数字平台管理员)    
+ip地址：填写服务器的外网ip地址    
 
 系统会自动给dp帐号设置下面权限：
 `order,searchreader,getreaderinfo,listbibliodbfroms,listdbfroms,getoperlog,getcalendar,getuser,changeuser,getsystemparameter,setsystemparameter,getres,writeres,managedatabase,getchannelinfo,managechannel`
 
-
 配置完毕点击下方【确定】按钮，再次点击下方【确定】按钮，返回实例管理页面。
-
 
 
 ### 4. 在前端内务测试通过穿透方式登录dp2library服务器
