@@ -34,7 +34,8 @@
 输入服务器地址，输入管理员帐户和密码（需要图书馆老师们配合输入）。然后弹出出“创建dp账户”页面    
 用户名：dp    
 密码：输入特定密码(咨询数字平台管理员)    
-ip地址：填写服务器的外网ip地址    
+ip地址：IP地址列表(每行一个)：这里填出绑定的ip地址，即输入后面希望通过dp2router访问的前端电脑出口ip地址。
+
 
 系统会自动给dp帐号设置下面权限：
 `order,searchreader,getreaderinfo,listbibliodbfroms,listdbfroms,getoperlog,getcalendar,getuser,changeuser,getsystemparameter,setsystemparameter,getres,writeres,managedatabase,getchannelinfo,managechannel`
@@ -44,6 +45,7 @@ ip地址：填写服务器的外网ip地址
 ### 4. 为登录帐号绑定ip或员工的手机号
 在用户界面的绑定字段设置格式为`router_ip:ip地址1|ip地址2|*sms,sms:手机号1|手机号2|*router_ip`
 例如`router_ip:58.240.197.146|*sms,sms:13862157150|*router_ip`
+
 router_ip是前端电脑的出口ip地址，设置好IP之后，这个IP的前端电脑可以直接穿透登录服务器。
 如果前端电脑的ip地址不固定，可以使用绑定手机号，登录时通过手机号接收短信验证码，输入验证码登录。
 
