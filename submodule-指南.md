@@ -67,26 +67,28 @@ PS C:\dp2>
 C:\0-d\code\dp3>**cd dp-library**
 
 C:\0-d\code\dp3\dp-library>**git checkout master**
-
+```
 Previous HEAD position was 9d34b8e... 添加 DigitalPlatform.LibraryRestClient 函数库
 Switched to branch 'master'
 Your branch is up-to-date with 'origin/master'.
-
+```
 C:\0-d\code\dp3\dp-library>**git checkout master**
-
+```
 Already on 'master'
 Your branch is up-to-date with 'origin/master'.
-
+```
 
 C:\0-d\code\dp3\dp-library>**git pull**
+```
 Already up-to-date.
-
+```
 C:\0-d\code\dp3\**dp-library>cd..**
 
 C:\0-d\code\dp3>**git commit -am "update submodule"**
+```
 [master e28fc69] update submodule
  1 file changed, 1 insertion(+), 1 deletion(-)
-
+```
 C:\0-d\code\dp3>**git push**
 ```
 fatal: HttpRequestException encountered.
