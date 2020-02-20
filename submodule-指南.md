@@ -82,7 +82,7 @@ C:\0-d\code\dp3\dp-library>**git pull**
 ```
 Already up-to-date.
 ```
-C:\0-d\code\dp3\**dp-library>cd..**
+C:\0-d\code\dp3\dp-library>**cd..**
 
 C:\0-d\code\dp3>**git commit -am "update submodule"**
 ```
@@ -106,6 +106,7 @@ To https://github.com/DigitalPlatform/dp3.git
 ```
 C:\0-d\code\dp3>
 
+**注意，如果在引用公共库的repo中修改了公共库的文件，再同步公共库的时候会有问题（当初没记录下来报的信息），需要先重新克隆整个项目代码，再用上面命令同步公共库。**
 
 ## 已有的克隆，本地文件刷新后，DigitalPlatform.Core Project 无法加载的问题
 
