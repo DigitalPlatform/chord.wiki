@@ -107,7 +107,21 @@ To https://github.com/DigitalPlatform/dp3.git
 ```
 C:\0-d\code\dp3>
 
-**注意，如果在引用公共库的repo中修改了公共库的文件，再同步公共库的时候会有问题（当初没记录下来报的信息），需要先重新克隆整个项目代码，再用上面命令同步公共库。**
+***
+
+特别注意，如果要修改公共repo(如 dp-library） 代码，需要单独把公共repo克隆到本地，然后修改代码，然后提交 PR。就是说公共repo和 引用它的仓库（如dp2 repo） 没有任何关系，公共库是个独立的 repo。
+
+公共repo修改后，引用这个公共 repo的目标仓库 要再 pull下来公共repo的 最新代码。而不能反过来，这也是 submodule 方式特别麻烦的地方，一定要小心。
+
+也就是说，自己的 repo 里面不要直接公共repo的修改代码！要注意修改到独立克隆的 dp-library 中。如果修改了自己 repo 里面复制过来的 dp-library 代码，可能后面你pull 拉取刷新的时候会遇到麻烦。
+
+**如果在引用公共库的repo中修改了公共库的文件，在同步公共库的时候会提示有修改（如下提示），同步很麻烦，需要先重新克隆整个项目代码，再用上面命令同步公共库。**
+```
+C:\0-d\code\dp3\dp-library>git checkout master
+Already on 'master'
+M       DigitalPlatform.LibraryRestClient/RestChannel.cs
+Your branch is up-to-date with 'origin/master'.
+```
 
 ## 已有的克隆，本地文件刷新后，DigitalPlatform.Core Project 无法加载的问题
 
