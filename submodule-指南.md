@@ -73,6 +73,8 @@ Previous HEAD position was 9d34b8e... 添加 DigitalPlatform.LibraryRestClient �
 Switched to branch 'master'
 Your branch is up-to-date with 'origin/master'.
 ```
+
+由于看到上面返回的内容不是直接是`Already on 'master'`，所以又执行了一下`git checkout master`
 C:\0-d\code\dp3\dp-library>**git checkout master**
 ```
 Already on 'master'
