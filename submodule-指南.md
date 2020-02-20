@@ -62,6 +62,49 @@ To https://github.com/DigitalPlatform/dp2.git
 PS C:\dp2>
 ```
 
+***
+再以dp3仓库引用dp-library为例
+C:\0-d\code\dp3>**cd dp-library**
+
+C:\0-d\code\dp3\dp-library>**git checkout master**
+
+Previous HEAD position was 9d34b8e... 添加 DigitalPlatform.LibraryRestClient 函数库
+Switched to branch 'master'
+Your branch is up-to-date with 'origin/master'.
+
+C:\0-d\code\dp3\dp-library>**git checkout master**
+
+Already on 'master'
+Your branch is up-to-date with 'origin/master'.
+
+
+C:\0-d\code\dp3\dp-library>**git pull**
+Already up-to-date.
+
+C:\0-d\code\dp3\**dp-library>cd..**
+
+C:\0-d\code\dp3>**git commit -am "update submodule"**
+[master e28fc69] update submodule
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+C:\0-d\code\dp3>**git push**
+```
+fatal: HttpRequestException encountered.
+   发送请求时出错。
+Username for 'https://github.com': renyh@dp2003.com
+Password for 'https://renyh@dp2003.com@github.com':
+Counting objects: 2, done.
+Delta compression using up to 8 threads.
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 268 bytes | 268.00 KiB/s, done.
+Total 2 (delta 1), reused 0 (delta 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/DigitalPlatform/dp3.git
+   df20913..e28fc69  master -> master
+```
+C:\0-d\code\dp3>
+
+
 ## 已有的克隆，本地文件刷新后，DigitalPlatform.Core Project 无法加载的问题
 
 进入 Git Console，执行
