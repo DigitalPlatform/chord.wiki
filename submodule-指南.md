@@ -63,7 +63,8 @@ PS C:\dp2>
 ```
 
 ***
-再以dp3仓库引用dp-library为例
+下面再以dp3仓库引用dp-library为例，介绍同步公共库的git命令。
+
 C:\0-d\code\dp3>**cd dp-library**
 
 C:\0-d\code\dp3\dp-library>**git checkout master**
