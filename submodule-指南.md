@@ -82,8 +82,24 @@ Your branch is up-to-date with 'origin/master'.
 ```
 
 C:\0-d\code\dp3\dp-library>**git pull**
+如果是刚克隆后的dp3代码，但dp3引用的dp-library是代码，拉取时显示如下
 ```
 Already up-to-date.
+```
+
+如果公共repo修改后，本地dp3拉取dp-library，显示如下
+```
+remote: Enumerating objects: 6, done.
+remote: Counting objects: 100% (6/6), done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 6 (delta 0), reused 1 (delta 0), pack-reused 0
+Unpacking objects: 100% (6/6), done.
+From https://github.com/DigitalPlatform/dp-library
+   e422378..d248f71  master     -> origin/master
+Updating e422378..d248f71
+Fast-forward
+ DigitalPlatform.LibraryRestClient/RestChannel.cs | 24 ++++++++++++++++++++++++
+ 1 file changed, 24 insertions(+)
 ```
 C:\0-d\code\dp3\dp-library>**cd..**
 
