@@ -22,7 +22,7 @@
   * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
   * [如何查看读者自己的信息](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E7%9C%8B%E8%AF%BB%E8%80%85%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BF%A1%E6%81%AF)
   * [如何续借图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%AD%E5%80%9F%E5%9B%BE%E4%B9%A6)
-  * [[如何预约图书]]
+  * [[如何在“我爱图书馆”公众号上预约图书]]
   * [如何绑定工作人员账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%B4%A6%E6%88%B7)
   * [如何设置好书推荐](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90)
   * [如何发布公告](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E5%8F%91%E5%B8%83%E5%85%AC%E5%91%8A)
