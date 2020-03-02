@@ -44,9 +44,9 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 
 上面的一些配置参数之间有互相连带的关系。如果要连接 dp2mserver，那么 dp2library 服务器参数和 dp2mserver 服务器参数都必须配置。如果要启用 Z39.50 服务，则 dp2library 服务器参数和 Z39.50 服务参数需要配置，但 dp2mserver 服务器参数不用配置。
 
-配置微信公众号不需要配置全局参数，需要配置“dp2Libray服务器”和“dp2Mserver服务器”；
-配置Z39.50功能需要配置“全局参数”、“dp2Libray服务器”和“Z39.50服务器”；
-配置SIP功能需要配置“全局参数”、“dp2Libray服务器”和“SIP服务器”；
+配置微信公众号不需要配置全局参数，需要配置“dp2Libray服务器”和“dp2Mserver服务器”；详见文档[如何微信公众号](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E4%B8%BA%E5%9B%BE%E4%B9%A6%E9%A6%86%E9%85%8D%E7%BD%AE%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7)
+配置Z39.50功能需要配置“全局参数”、“dp2Libray服务器”和“Z39.50服务器”.详见文档[如何配置Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AEZ39.50%E6%9C%8D%E5%8A%A1%E5%99%A8)
+配置SIP功能需要配置“全局参数”、“dp2Libray服务器”和“SIP服务器”。详见文档[https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AESIP2%E6%9C%8D%E5%8A%A1%E5%99%A8](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AESIP2%E6%9C%8D%E5%8A%A1%E5%99%A8)
 
 ## 配置全局参数
 
