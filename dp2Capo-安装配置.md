@@ -56,9 +56,9 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 
 ### “capo 代理账户”属性页
 
-* dp2library 服务器 URL。这里需要输入一个 dp2library 服务器，或者单机版/小型版 dp2libraryxe 服务器的 URL。如果不知道 dp2library 服务器的 URL 是什么，可以利用 dp2Installer 模块中的相关功能查看获得；如果不知道 dp2libraryxe 的 URL 是什么，可以从 dp2library 菜单命令“帮助/设置监听 URL”中查看获得，注意这是一个分号间隔若干 URL 的字符串，只需要取其中一个 URL 即可。
+* dp2library 服务器 URL。这里需要输入一个 dp2library 服务器，或者单机版/小型版 dp2libraryxe 服务器的 URL。如果不知道 dp2library 服务器的 URL 是什么，可以利用 dp2Installer 模块中的相关功能查看获得；如果不知道 dp2libraryxe 的 URL 是什么，可以从 dp2library 菜单命令“帮助/设置监听 URL”中查看获得，注意这是一个分号间隔若干 URL 的字符串，只需要取其中一个 URL 即可，一般情况下chordinstaller和dp2installer部署在同一台服务器电脑上，选任意一个URL都可以。
 
-* 代理账户的用户名和密码。所谓代理账户，就是当 dp2capo 要针对上述 dp2library 服务器做某些管理操作的时候所需要的账户。这个账户应该在 dp2library 服务器中已经存在，或者在当前安装界面上临时创建。(Z39.50 服务功能一般不会用到这个账户，不过 Z39.50 服务安装的阶段可能会用到这个账户名)
+* 代理账户的用户名和密码。所谓代理账户，就是当 dp2capo 要针对上述 dp2library 服务器做某些管理操作的时候所需要的账户。这个账户应该在 dp2library 服务器中已经存在，或者在当前安装界面上临时创建。(用户可以通过使用dp2内务访问服务器，从“功能”-“系统维护”-“用户窗”来查看。Z39.50 服务功能一般不会用到这个账户，不过 Z39.50 服务安装的阶段可能会用到这个账户名)
 
 可以用检测按钮来检测这个代理账户是否存在，密码是否正确。
 
