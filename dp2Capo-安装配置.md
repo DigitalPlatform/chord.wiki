@@ -72,6 +72,8 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 
 * “为工作人员添加微信公众号权限”按钮。这个按钮的作用是，给 dp2library 的工作人员账户添加在微信公众号“我爱图书馆”中进行管理所需的一系列 dp2library 权限。如果不打算连接到 dp2mserver，则不必要使用这个功能。
 
+点击“为工作人员添加管理公众号的权限”按钮，系统弹出工作人员账户列表，选择需要添加权限的账户名称，点击“添加”即可，添加完后点击“返回”按钮，关闭列表。
+
 ### “dp2Router”属性页
 
 * “用于 dp2Router 的，dp2library 服务器 URL”。这是一个 URL 列表，可以填写多行内容，每行一个 URL。当内务等前端利用 dp2Router 穿透访问连接到 dp2mserver 的 dp2library 服务器的时候，由于 dp2Router 仅支持 Restful 和 basic.http 协议，所以需要在这里配置 dp2Capo 所连接的 Restful 和 basic.http 类型的协议 URL，这两种 URL 可以在 dp2Installer 里面查到。这里配置的多行 URL 都应该是同一个 dp2library 服务器(也是前面 dp2library 服务器参数指向的同一个服务器)的 URL，它们之间只是协议类型不同。
