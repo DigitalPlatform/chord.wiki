@@ -46,7 +46,7 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 
 配置微信公众号不需要配置全局参数，需要配置“dp2Libray服务器”和“dp2Mserver服务器”；详见文档[如何微信公众号](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E4%B8%BA%E5%9B%BE%E4%B9%A6%E9%A6%86%E9%85%8D%E7%BD%AE%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7)
 配置Z39.50功能需要配置“全局参数”、“dp2Libray服务器”和“Z39.50服务器”.详见文档[如何配置Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AEZ39.50%E6%9C%8D%E5%8A%A1%E5%99%A8)
-配置SIP功能需要配置“全局参数”、“dp2Libray服务器”和“SIP服务器”。详见文档[https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AESIP2%E6%9C%8D%E5%8A%A1%E5%99%A8](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AESIP2%E6%9C%8D%E5%8A%A1%E5%99%A8)
+配置SIP功能需要配置“全局参数”、“dp2Libray服务器”和“SIP服务器”。详见文档[如何配置SIP服务器](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AESIP2%E6%9C%8D%E5%8A%A1%E5%99%A8)
 
 ## 配置全局参数
 
@@ -66,7 +66,7 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 
 ### “capo 代理账户”属性页
 
-* dp2library 服务器 URL。这里需要输入一个 dp2library 服务器，或者单机版/小型版 dp2libraryxe 服务器的 URL。如果不知道 dp2library 服务器的 URL 是什么，可以利用 dp2Installer 模块中的相关功能查看获得；如果不知道 dp2libraryxe 的 URL 是什么，可以从 dp2library 菜单命令“帮助/设置监听 URL”中查看获得，注意这是一个分号间隔若干 URL 的字符串，只需要取其中一个 URL 即可，一般情况下chordinstaller和dp2installer部署在同一台服务器电脑上，选任意一个URL都可以。
+* dp2library 服务器 URL。这里需要输入一个 dp2library 服务器，或者单机版/小型版 dp2libraryxe 服务器的 URL。如果不知道 dp2library 服务器的 URL 是什么，可以利用 dp2Installer 模块中的相关功能查看获得；如果不知道 dp2libraryxe 的 URL 是什么，可以从 dp2library 菜单命令“帮助/设置监听 URL”中查看获得，注意这是一个分号间隔若干 URL 的字符串，只需要取其中一个 URL 即可，一般情况下chordinstaller和dp2installer部署在同一台服务器电脑上，这是选择使用net.pipe协议速度会更快一些。
 
 * 代理账户的用户名和密码。所谓代理账户，就是当 dp2capo 要针对上述 dp2library 服务器做某些管理操作的时候所需要的账户。这个账户应该在 dp2library 服务器中已经存在，或者在当前安装界面上临时创建，系统默认的用户名为capo。(Z39.50 服务功能一般不会用到这个账户，不过 Z39.50 服务安装的阶段可能会用到这个账户名)
 
