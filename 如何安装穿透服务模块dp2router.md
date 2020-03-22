@@ -2,7 +2,7 @@
 
 在服务器上打开dp2Installer安装实用工具，点击菜单“dp2Library/配置实例"，双击打开对应的实例，检查是否配置了rest协议，如果没有配置，点击右侧按钮...，打开“协议绑定”页面，选择REST协议。
 
-注意rest默认地址是 `rest.http://localhost/dp2library/rest/实例名/ `，但router功能要求rest协议末尾地址一定是rest，所以要把地址改为`rest.http://localhost/dp2library/实例名/rest/`。 
+**注意**：rest默认地址是 `rest.http://localhost/dp2library/rest/实例名/ `，**但router功能要求rest协议末尾地址一定是rest**，所以要把地址改为`rest.http://localhost/dp2library/实例名/rest/`。 
 
 ### 2. 配置dp2MServer地址和capo_XXX帐户，并且义务需包含webCall:router
 在chordInstaller里打开dp2mserver的参数配置。
