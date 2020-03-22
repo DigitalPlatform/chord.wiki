@@ -4,6 +4,8 @@ dp2Capo 模块是一个用于桥接 dp2library 和外部系统的模块。它具
 
 * 提供 Z39.50 服务功能，让 dp2library 中的数据能通过 Z39.50 协议发布，提供给各种 Z39.50 前端检索；
 
+* 和 dp2MServer 点对点服务器连接，实现远程穿透访问dp2library 服务器。
+
 * 和 dp2MServer 点对点服务器连接，让 dp2library 服务器加入“我爱图书馆”微信公众号分布式网络，和共享检索网络。
 
 * 提供 SIP 服务功能，让 dp2library 中的数据能通过 SIP 协议发布，提供给各种 SIP 前端；
