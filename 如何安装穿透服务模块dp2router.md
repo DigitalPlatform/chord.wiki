@@ -98,11 +98,9 @@ dp账户下【绑定】一栏设置为“ip:localhost,router_ip:*”,，如果�
 
 例如：`router_ip:58.240.197.146|*sms,sms:1388888888|*router_ip`表示当前dp账户绑定了一个IP,一个手机号码。
 
-注：router_ip或手机号是或的方式，配置其一就可以。
+注：router_ip或手机号是“或”的方式，不一定都要配置，一般配置其一就可以。
 
-### 四. 在前端内务测试通过穿透方式登录dp2library服务器
-在dp2内务，登录时地址输入`rest.http://dp2003.com:8888/capo_***/rest`，输入dp账户和密码 检查是否能访问。
-参考[如何通过穿透方式访问dp2服务器](https://github.com/DigitalPlatform/chord/issues/238)
+# 四. 在前端内务测试通过穿透方式登录dp2library服务器
+在dp2内务，登录时地址输入`rest.http://dp2003.com:8888/capo_***/rest`，输入dp账户和密码，根据实际配置检查所绑定的手机号码是否可以收到验证码。
 
-***
-参考 https://github.com/DigitalPlatform/chord/issues/223
+过程参考[如何通过穿透方式访问dp2服务器](https://github.com/DigitalPlatform/chord/issues/238)
