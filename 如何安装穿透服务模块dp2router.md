@@ -4,11 +4,19 @@
 
 ***
 
-# 一. 为dp2library打开rest协议
+# 一. 为dp2library打开相关协议
 
-在用户的服务器上打开dp2Installer安装实用工具，点击菜单“dp2Library/配置实例"，双击打开对应的实例，检查是否配置了rest协议，如果没有配置，点击右侧按钮...，打开“协议绑定”页面，选择REST协议。
+在用户的服务器上打开dp2Installer安装实用工具，点击菜单“dp2Library/配置实例"，双击打开对应的实例，检查是否配置了rest协议。
 
-**注意**：rest协议的默认地址是 `rest.http://localhost/dp2library/rest/实例名/ `形式，**但router功能要求rest协议末尾地址一定是rest**，所以要把地址改为`rest.http://localhost/dp2library/实例名/rest/`的形式。 
+**由于router功能要求rest协议地址一定是rest结尾，basic协议一定要以basic结尾**，所以当服务器没有配置这两种协议或者协议结尾不正确时，需要重新配置。
+
+点击【协议绑定】右侧按钮【...】，打开【选择服务器通讯协议】页面，勾选【REST.HTTP】。rest协议的默认地址是 `rest.http://localhost/dp2library/rest/实例名/ `形式，要改为`rest.http://localhost/dp2library/实例名/rest/`的形式。
+
+如果需要使用basic.http协议，勾选 【BASIC.HTTP】,并将地址更改为`basic.http://localhost/dp2library/实例名/basic/`
+
+改完后，点击【确定】按钮，从【协议绑定】文本框里面将rest或basic协议地址，以及net.pipe协议地址复制粘贴到一个记事本里面，以备后面配置需要时直接拷贝。
+
+然后，**一定要退出实例**，并退出dp2Installer。不然后面验证时服务器无法相应。
 
 # 二. 通过dp2capo配置【dp2Library服务器】和【dp2MServer服务器】 
 
