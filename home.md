@@ -34,6 +34,7 @@
   * [工作人员如何设置图书馆介绍](https://github.com/DigitalPlatform/chord/wiki/%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E5%9B%BE%E4%B9%A6%E9%A6%86%E4%BB%8B%E7%BB%8D)
   * [如何运用公众号进行图书借还](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E8%BF%90%E7%94%A8%E5%85%AC%E4%BC%97%E5%8F%B7%E8%BF%9B%E8%A1%8C%E5%9B%BE%E4%B9%A6%E5%80%9F%E8%BF%98)
   * [[公众号图书专业借还]]
+  * [馆员如何审核读者注册信息](https://github.com/DigitalPlatform/chord/wiki/%E9%A6%86%E5%91%98%E5%A6%82%E4%BD%95%E5%AE%A1%E6%A0%B8%E8%AF%BB%E8%80%85%E6%B3%A8%E5%86%8C%E4%BF%A1%E6%81%AF)
 
 * 我爱图书馆公众号-后台配置
   * [[读者借还书权限设置]]
