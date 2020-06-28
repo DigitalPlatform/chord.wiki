@@ -72,7 +72,7 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 
 ### “capo 代理账户”属性页
 
-* dp2library 服务器 URL。这里需要输入一个 dp2library 服务器，或者单机版/小型版 dp2libraryxe 服务器的 URL。如果不知道 dp2library 服务器的 URL 是什么，可以利用 dp2Installer 模块中的相关功能查看获得；如果不知道 dp2libraryxe 的 URL 是什么，可以从 dp2library 菜单命令“帮助/设置监听 URL”中查看获得，注意这是一个分号间隔若干 URL 的字符串，只需要取其中一个 URL 即可，一般情况下chordinstaller和dp2installer部署在同一台服务器电脑上，这是选择使用net.pipe协议速度会更快一些。
+* dp2library 服务器 URL。这里需要输入一个 dp2library 服务器，或者单机版/小型版 dp2libraryxe 服务器的 URL。如果不知道 dp2library 服务器的 URL 是什么，单机版可以使用dp2libraryxe主菜单上的“帮助/设置监听 URL”中查看获得；标准版服务器可以在部署服务器的电脑上利用 dp2Installer 安装实用工具来查看，具体在【dp2library】-【配置实例】-【修改一个实例】对话框的【协议绑定】栏。注意这里可能多个 URL 的字符串，只需要取其中一个即可，一般情况下chordinstaller和dp2installer部署在同一台服务器电脑上，这时选择net.pipe协议速度会更快一些。
 
 * 代理账户的用户名和密码。所谓代理账户，就是当 dp2capo 要针对上述 dp2library 服务器做某些管理操作的时候所需要的账户。这个账户应该在 dp2library 服务器中已经存在，或者在当前安装界面上临时创建，系统默认的用户名为capo。(Z39.50 服务功能一般不会用到这个账户，不过 Z39.50 服务安装的阶段可能会用到这个账户名)
 
@@ -84,7 +84,7 @@ chordInstaller 的 'dp2Capo' 菜单里面的命令，是用于安装和维护 dp
 
 * 消息队列路径。一般是直接点“获得”按钮，自动从刚才配置的 dp2library 服务器获得这个消息队列路径。有可能会弹出一个对话框要求输入 dp2library 服务器的管理员账户，一个较高权限的账户名和密码，使得安装程序可以获得这个消息队列路径，按提示操作即可。
 
-如果点击“获得”后无法获得具体的路径，可以先利用dp2Installer在对应实例的“修改一个实例”界面，点击下方的“配置library.xml”/"自动配置MSMQ参数"后，再回到ChordInstaller来配置消息队列。
+如果点击“获得”后无法获得具体的路径，可以先利用dp2Installer在对应实例的“修改一个实例”界面，点击下方【配置library.xml】-【自动配置MSMQ参数】后，再回到ChordInstaller来配置消息队列。
 
 ### “微信”属性页
 
