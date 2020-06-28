@@ -20,7 +20,7 @@ chordInstaller 的安装包下载地址为：
 
 [http://dp2003.com/chordinstaller/v1/publish.htm](http://dp2003.com/chordinstaller/v1/publish.htm)
 
-请在打算安装 dp2Capo 模块的服务器上先安装 dp2Installer 工具。
+请在打算安装 dp2Capo 模块的服务器上先安装 chordInstaller 工具。
 
 启动 chordInstaller 时，如果以前用它安装过 dp2Capo 模块，它会检查 dp2Capo 模块是否有更新，有更新会提示，按照提示操作即可。
 
