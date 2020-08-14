@@ -14,6 +14,11 @@
   * [[如何安装穿透服务模块dp2router]]
   * [[穿透功能不正常的检查清单]]
 
+* 我爱图书馆公众号-后台配置
+  * [[读者借还书权限设置]]
+  * [[如何开通公众号的“读者注册”功能]]
+  * [如何修改微信公众号超期提醒日期](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%BF%AE%E6%94%B9%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E8%B6%85%E6%9C%9F%E6%8F%90%E9%86%92%E6%97%A5%E6%9C%9F)
+
 * 我爱图书馆公众号-功能总介
   * [我爱图书馆的相关设施](我爱图书馆的相关设施)
   * [[我爱图书馆 功能介绍]]
@@ -37,10 +42,6 @@
   * [[公众号图书专业借还]]
   * [馆员如何审核读者注册信息](https://github.com/DigitalPlatform/chord/wiki/%E9%A6%86%E5%91%98%E5%A6%82%E4%BD%95%E5%AE%A1%E6%A0%B8%E8%AF%BB%E8%80%85%E6%B3%A8%E5%86%8C%E4%BF%A1%E6%81%AF)
 
-* 我爱图书馆公众号-后台配置
-  * [[读者借还书权限设置]]
-  * [[如何开通公众号的“读者注册”功能]]
-  * [如何修改微信公众号超期提醒日期](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%BF%AE%E6%94%B9%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E8%B6%85%E6%9C%9F%E6%8F%90%E9%86%92%E6%97%A5%E6%9C%9F)
 
 * 公众号问题处理
   * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
