@@ -10,6 +10,7 @@
   * [[如何配置SIP2服务器]]
   * [[如何为图书馆配置微信公众号]]
   * [[如何为微信公众号增加分馆]]
+  * [用户单位服务器迁移后的公众号配置](https://github.com/DigitalPlatform/dp2/issues/530)
   * [[如何安装穿透服务模块dp2router]]
   * [[穿透功能不正常的检查清单]]
 
@@ -39,6 +40,11 @@
 * 我爱图书馆公众号-后台配置
   * [[读者借还书权限设置]]
   * [[如何开通公众号的“读者注册”功能]]
+  * [[如何修改微信公众号超期提醒日期]]
+
+* 公众号问题处理
+  * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
+  * [微信公众号查询书目出现“加载table格式出错，缺少根元素”处理](https://github.com/DigitalPlatform/dp2/issues/174)
 
 * 合作开发
   * [[Github协作开发]]
