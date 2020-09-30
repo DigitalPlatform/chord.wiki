@@ -46,6 +46,8 @@
 
 点击【消息队列】文本框右侧的【获得】按钮，系统自动赋值即可。这样配置后，为穿透账户绑定手机号码后，手机才能收到短信验证码。
 
+配置消息队列的前提是dp2library服务器上安装了MSMQ.
+
 ### 1.3【dp2router】属性页参数设置
 
 【用于 dp2Router 的dp2library 服务器 URL】：这是一个 URL 列表，可以填写多行内容，每行一个 URL。由于 dp2Router 仅支持 Restful 和 basic.http 协议，所以需要在这里配置 dp2Capo 所连接的 Restful 或 basic.http 类型的协议 URL，这两种 URL 可以在 dp2Installer 里面查到。例如`rest.http://localhost/dp2library/demo/rest/`
