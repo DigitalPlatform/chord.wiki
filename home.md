@@ -47,6 +47,7 @@
 * 公众号问题处理
   * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
   * [微信公众号查询书目出现“加载table格式出错，缺少根元素”处理](https://github.com/DigitalPlatform/dp2/issues/174)
+  * [公众号异常处理](https://github.com/DigitalPlatform/chord/issues/255)
 
 * 合作开发
   * [[Github协作开发]]
